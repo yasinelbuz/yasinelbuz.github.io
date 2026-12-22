@@ -3,6 +3,9 @@ title: 2026 Yılı Benim için Nasıl Geçti
 description: "2026 yılı benim için nasıl geçti 2027 yılından ne bekliyorum. "
 pubDate: 2026-12-23
 ---
+![image](https://images.pexels.com/photos/2611691/pexels-photo-2611691.jpeg)
+
+
 Son bir kaç yılımı düşündüğümde çok iyi geçtiğini söyleyemem. Bazı zamanlar çok yıpratıcı ve yorucu, bazı zamanlar ise akıp gittiği günler vardı. 2026 yılı farklılıkların olduğu garip bir yıldı. Bu yıl bazı şeylerden uzaklaştığım ve bazı yeni hobilere yelken açtığım farklı deneyimlerin olduğu bir yıldı.   
 
 Yazılımı tamamen bıraktım. Öğretmenliğe başladım. Öğretmenliğe başlamadan önce de hiç alanım olmayan bir alan bir kaç iş yaptım bunları anlatmak bile istemiyorum :) eForKids adında çocuklara mühendislik ve yazılım alanlarında eğitim vermeyi amaçlayan bir akademi kurdum. Üstelik bunların yanında uzun zamandır ilgilenmediğim kadar çok yeni şeyle ilgilenmeye başladım.  
